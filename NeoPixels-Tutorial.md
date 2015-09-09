@@ -3,7 +3,7 @@ This wiki contains instruction on how to setup and use Blocky blocks to illumina
 
 # Hardware Requirements
 * Arduino Uno - ([http://store-usa.arduino.cc/products/a000066](http://store-usa.arduino.cc/products/a000066))
-* Adafruit NeoPixel Strip
+* Adafruit NeoPixel Strip - ([https://www.adafruit.com/products/1376](https://www.adafruit.com/products/1376))
 * Jumper Wires
 
 # Software Requirements

@@ -1,0 +1,17 @@
+# Introduction
+This wiki contains instruction on how to setup and creates blocks to illuminate a NeoPixel strip using BlockyDuino and the extensions from this repository.
+
+# Hardware Requirements
+* Arduino Uno
+* Adafruit NeoPixel Strip
+* Jumper Wires
+
+# Software Requirements
+* Follow original BlockyDuino instructions
+* Adafruit NeoPixel library
+* Download the zip file for this repository or clone it
+
+# Installation Instructions
+
+# Blocky Tutorial
+Below are the steps to illuminate your NeoPixel strip with any type of animation or color without writing any Arduino code.

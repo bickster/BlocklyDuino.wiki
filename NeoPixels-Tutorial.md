@@ -12,6 +12,6 @@ This wiki contains instruction on how to setup and use Blocky blocks to illumina
 * Download the zip file for this repository or clone it
 
 # Installation Instructions
-
+1. Download and install Arduino IDE - ([https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software))
 # Blocky Tutorial
 Below are the steps to illuminate your NeoPixel strip with any type of animation or color without writing any Arduino code.

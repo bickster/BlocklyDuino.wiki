@@ -23,5 +23,6 @@ This wiki contains instruction on how to setup and use Blocky blocks to illumina
 7. CD into the BlockyDuino directory 
 8. Run the the web server. "python arduino_web_server.py"
 9. Fire up a browser and go to [http://127.0.0.1:8080](http://127.0.0.1:8080)
+
 # Blocky Tutorial
 Below are the steps to illuminate your NeoPixel strip with any type of animation or color without writing any Arduino code.

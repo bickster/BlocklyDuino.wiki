@@ -23,8 +23,10 @@ This wiki contains instruction on how to setup and use Blocky blocks to illumina
 2. Add the arduino executable to the system PATH.  On Mac it's in the _Contents/MacOS_ directory. On Linux it's in the TBD. On Windows it's in the _C:\Program Files (x86)\Arduino_
    * Windows: "set PATH=path to arduino binary;%PATH%"
    * Linux, Mac: "export PATH=path to arduino binary:$PATH"
-3. Plug-in your Arduino UNO
+3. Plug-in your Arduino Uno into the USB port on your computer
 4. Launch the Arduino IDE
+5. Go to Tools->Boards and select the **Arduino Uno**
+6. Go to Tools->Ports and select the port the Arduino Uno is plugged into and write down the port. On Mac/Linux the port will be something like _/dev/xxxx_ On Windows it will be _COM6_ where the 6 could be any number.
 5. Go to ports and find the device......
 3. CD into the BlockyDuino directory 
 4. Run the the web server. "python arduino_web_server.py --port"

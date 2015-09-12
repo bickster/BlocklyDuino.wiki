@@ -18,7 +18,7 @@ This wiki contains instruction on how to setup and use Blocky blocks to illumina
 3. Download this repository - ([https://github.com/bickster/BlocklyDuino/archive/master.zip](https://github.com/bickster/BlocklyDuino/archive/master.zip))
 4. Extract the repository zip file
 
-# Setup Instructions
+# BlockyDuino Setup Instructions
 1. Launch a CMD prompt or terminal shell
 2. Add the arduino executable to the system PATH.  On Mac it's in the _Contents/MacOS_ directory. On Linux it's in the TBD. On Windows it's in the _C:\Program Files (x86)\Arduino_
    * Windows: "`set PATH=path to arduino binary;%PATH%`"
@@ -31,5 +31,7 @@ This wiki contains instruction on how to setup and use Blocky blocks to illumina
 4. Run the the web server. "`python arduino_web_server.py --port=/dev/xxxx or --port=COM6`"
 5. Fire up a browser and go to [http://127.0.0.1:8080](http://127.0.0.1:8080).  You should see the BlockyDuino web interface.
 
+# Arduino Uno & NeoPixel Setup Instructions
+Quick Test Program
 # Blocky Tutorial
 Below are the steps to illuminate your NeoPixel strip with any type of animation or color without writing any Arduino code.

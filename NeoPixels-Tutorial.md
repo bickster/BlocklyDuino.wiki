@@ -27,8 +27,7 @@ This wiki contains instruction on how to setup and use Blocky blocks to illumina
 4. Launch the Arduino IDE
 5. Go to Tools->Boards and select the **Arduino Uno**
 6. Go to Tools->Ports and select the port the Arduino Uno is plugged into and write down the port. On Mac/Linux the port will be something like _/dev/xxxx_ On Windows it will be _COM6_ where the 6 could be any number.
-5. Go to ports and find the device......
-3. CD into the BlockyDuino directory 
+3. In the CMD prompt or terminal cd into the BlockyDuino directory 
 4. Run the the web server. "python arduino_web_server.py --port"
 5. Fire up a browser and go to [http://127.0.0.1:8080](http://127.0.0.1:8080).  You should see the BlockyDuino web interface.
 

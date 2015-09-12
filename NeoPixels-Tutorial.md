@@ -21,7 +21,6 @@ This wiki contains instruction on how to setup and use Blocky blocks to illumina
 # Setup Instructions
 1. Launch a CMD prompt or terminal shell
 2. Add the arduino executable to the system PATH.  On Mac it's in the _Contents/MacOS_ directory. On Linux it's in the TBD. On Windows it's in the _C:\Program Files (x86)\Arduino_
- 
    * Windows: "set PATH=path to arduino binary;%PATH%"
    * Linux, Mac: "export PATH=path to arduino binary:$PATH"
 3. Plug-in your Arduino UNO
